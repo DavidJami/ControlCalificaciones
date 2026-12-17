@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_bg">#F4F6FA</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+
+    <color name="brand_navy">#0F172A</color>
+    <color name="brand_indigo">#1E3A8A</color>
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_primary_soft">#DBEAFE</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <color name="status_pass_text">#15803D</color>
+    <color name="status_pass_bg">#DCFCE7</color>
+    <color name="status_pass_bright">#4ADE80</color>
+
+    <color name="status_fail_text">#B91C1C</color>
+    <color name="status_fail_bg">#FEE2E2</color>
+    <color name="status_fail_bright">#FCA5A5</color>
+
+    <color name="status_empty_text">#475569</color>
+    <color name="status_empty_bg">#E2E8F0</color>
+</resources>
